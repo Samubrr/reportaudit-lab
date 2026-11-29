@@ -1,16 +1,87 @@
 {
   "@context": "https://openvex.dev/ns/v0.2.0",
-  "@id": "https://github.com/TU-USUARIO/reportaudit-lab/vex/2026-001",
-  "author": "Nombre Apellido <tu-correo@ejemplo.com>",
-  "timestamp": "2026-10-01T10:00:00Z",
+  "@id": "https://github.com/Samubrr/reportaudit-lab/vex/2026-001",
+  "author": "Samuel Bernabeu <sbernabeu@alu.ucam.edu>",
+  "timestamp": "2026-11-28T18:20:57Z",
   "version": 1,
   "statements": [
     {
-      "vulnerability": { "name": "CVE-XXXX-XXXXX" },
-      "products": [ { "@id": "pkg:pypi/paquete@version" } ],
-      "status": "not_affected",
-      "justification": "vulnerable_code_not_in_execute_path",
-      "impact_statement": "Explica aquí, con evidencia del código, por qué la vulnerabilidad no es explotable en ReportAudit."
+      "vulnerability": {"name": "GHSA-2g68-c3qc-8985"},
+      "products": [{"@id": "pkg:pypi/werkzeug@3.1.9"}],
+      "status": "fixed",
+      "action_statement": "La versión 3.1.9 de Werkzeug incluida en ReportAudit incorpora la corrección indicada por Grype."
+    },
+    {
+      "vulnerability": {"name": "GHSA-q34m-jh98-gwm2"},
+      "products": [{"@id": "pkg:pypi/werkzeug@3.1.9"}],
+      "status": "fixed",
+      "action_statement": "La versión 3.1.9 de Werkzeug incluida en ReportAudit incorpora la corrección indicada por Grype."
+    },
+    {
+      "vulnerability": {"name": "GHSA-f9vj-2wh5-fj8j"},
+      "products": [{"@id": "pkg:pypi/werkzeug@3.1.9"}],
+      "status": "fixed",
+      "action_statement": "La versión 3.1.9 de Werkzeug incluida en ReportAudit incorpora la corrección indicada por Grype."
+    },
+    {
+      "vulnerability": {"name": "GHSA-hgf8-39gv-g3f2"},
+      "products": [{"@id": "pkg:pypi/werkzeug@3.1.9"}],
+      "status": "fixed",
+      "action_statement": "La versión 3.1.9 de Werkzeug incluida en ReportAudit incorpora la corrección indicada por Grype."
+    },
+    {
+      "vulnerability": {"name": "GHSA-29vq-49wr-vm6x"},
+      "products": [{"@id": "pkg:pypi/werkzeug@3.1.9"}],
+      "status": "fixed",
+      "action_statement": "La versión 3.1.9 de Werkzeug incluida en ReportAudit incorpora la corrección indicada por Grype."
+    },
+    {
+      "vulnerability": {"name": "GHSA-87hc-h4r5-73f7"},
+      "products": [{"@id": "pkg:pypi/werkzeug@3.1.9"}],
+      "status": "fixed",
+      "action_statement": "La versión 3.1.9 de Werkzeug incluida en ReportAudit incorpora la corrección indicada por Grype."
+    },
+    {
+      "vulnerability": {"name": "GHSA-g6x2-hccm-hh4m"},
+      "products": [{"@id": "pkg:pypi/werkzeug@3.1.9"}],
+      "status": "fixed",
+      "action_statement": "La versión 3.1.9 de Werkzeug incluida en ReportAudit incorpora la corrección indicada por Grype."
+    },
+    {
+      "vulnerability": {"name": "GHSA-h5c8-rqwp-cp95"},
+      "products": [{"@id": "pkg:pypi/jinja2@3.1.6"}],
+      "status": "fixed",
+      "action_statement": "La versión 3.1.6 de Jinja2 incluida en ReportAudit incorpora la corrección indicada por Grype."
+    },
+    {
+      "vulnerability": {"name": "GHSA-h75v-3vvj-5mfj"},
+      "products": [{"@id": "pkg:pypi/jinja2@3.1.6"}],
+      "status": "fixed",
+      "action_statement": "La versión 3.1.6 de Jinja2 incluida en ReportAudit incorpora la corrección indicada por Grype."
+    },
+    {
+      "vulnerability": {"name": "GHSA-q2x7-8rv6-6q7h"},
+      "products": [{"@id": "pkg:pypi/jinja2@3.1.6"}],
+      "status": "fixed",
+      "action_statement": "La versión 3.1.6 de Jinja2 incluida en ReportAudit incorpora la corrección indicada por Grype."
+    },
+    {
+      "vulnerability": {"name": "GHSA-cpwx-vrp4-4pq7"},
+      "products": [{"@id": "pkg:pypi/jinja2@3.1.6"}],
+      "status": "fixed",
+      "action_statement": "La versión 3.1.6 de Jinja2 incluida en ReportAudit incorpora la corrección indicada por Grype."
+    },
+    {
+      "vulnerability": {"name": "GHSA-gmj6-6f8f-6699"},
+      "products": [{"@id": "pkg:pypi/jinja2@3.1.6"}],
+      "status": "fixed",
+      "action_statement": "La versión 3.1.6 de Jinja2 incluida en ReportAudit incorpora la corrección indicada por Grype."
+    },
+    {
+      "vulnerability": {"name": "GHSA-68rp-wp8r-4726"},
+      "products": [{"@id": "pkg:pypi/flask@3.1.3"}],
+      "status": "fixed",
+      "action_statement": "La versión 3.1.3 de Flask incluida en ReportAudit incorpora la corrección indicada por Grype."
     }
   ]
 }
